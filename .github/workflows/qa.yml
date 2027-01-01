@@ -182,7 +182,7 @@ jobs:
       - name: Send via Gmail
         if: ${{ !cancelled() && env.send == 'true' }}
         continue-on-error: true
-        uses: dawidd6/action-send-mail@v24
+        uses: dawidd6/action-send-mail@v25
         with:
           server_address: smtp.gmail.com
           server_port: 465
